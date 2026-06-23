@@ -24,6 +24,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://aegislabs.com"),
   title: "AEGIS Labs — Independent Innovation Studio",
   description:
     "AEGIS Labs designs and builds digital ecosystems for communities, education, and competitive gaming — platforms, intelligent systems, and digital experiences.",
