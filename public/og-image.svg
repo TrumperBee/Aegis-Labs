@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0D12"/>
+  <path d="M600 80 L780 200 L780 350 C780 430 700 490 600 530 C500 490 420 430 420 350 L420 200 L600 80Z" fill="none" stroke="#B8862B" stroke-width="3"/>
+  <text x="600" y="400" font-family="Georgia, serif" font-size="56" fill="#EDEFF2" text-anchor="middle" letter-spacing="4">AEGIS LABS</text>
+  <text x="600" y="450" font-family="Arial, sans-serif" font-size="20" fill="#8B93A1" text-anchor="middle" letter-spacing="2">INDEPENDENT INNOVATION STUDIO</text>
+</svg>
